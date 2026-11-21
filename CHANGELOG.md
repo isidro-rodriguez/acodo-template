@@ -7,6 +7,17 @@ proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-11-21
+
+### Added
+
+- `main` muestra un mensaje con el `Logger` de acodo, como ejemplo mínimo de uso.
+
+### Changed
+
+- El logo sale sin colores si la salida no es una terminal o existe `NO_COLOR`.
+- `acodo` actualizado a 0.6.0 en el lock.
+
 ## [0.4.0] - 2026-11-17
 
 ### Added
