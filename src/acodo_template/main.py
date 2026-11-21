@@ -1,5 +1,12 @@
 """Entrada a la aplicación."""
 
+import os
+import sys
+
+from acodo.logger import Logger
+
+from acodo_template import __version__
+
 COLORS = {
     "green": "\x1b[38;2;46;125;50m",
     "light_green": "\x1b[38;2;102;187;106m",
@@ -44,14 +51,20 @@ def _color_key(row: int) -> str:
 
 
 def print_welcome() -> None:
-    """Imprime la bienvenida con el logo en los colores de Acodo."""
+    """Imprime la bienvenida con el logo en los colores de Acodo.
+
+    Sin color si la salida no es una terminal o existe `NO_COLOR`.
+    """
+    color = sys.stdout.isatty() and "NO_COLOR" not in os.environ
     for row, text in enumerate(LOGO_ART.strip("\n").split("\n")):
-        print(f"{COLORS[_color_key(row)]}{text}{COLORS['reset']}")
+        print(f"{COLORS[_color_key(row)]}{text}{COLORS['reset']}" if color else text)
 
 
 def main() -> None:
-    """Función principal."""
+    """Función principal: muestra el logo y un mensaje con el logger de acodo."""
     print_welcome()
+    log = Logger("acodo_template")
+    log.info("acodo-template %(version)s listo.", version=__version__)
 
 
 if __name__ == "__main__":

@@ -89,7 +89,8 @@ and rebuilds this file from the rules below. So:
 - Python 3.13+. `acodo` is the utility library and the only runtime dependency: use it before
   writing helpers of your own.
 - Run the app with `uv run acodo-template` or `uv run python -m acodo_template`.
-- `main.py` only prints a placeholder banner (the logo) to show the project starts; replace
+- `main.py` only prints a placeholder banner (the logo) and one line through `acodo.logger.Logger`
+  (a minimal example of acodo in use) to show the project starts; replace
   it with the real entry point when the project gets one.
 - Every `__init__.py` has a short docstring. `README.md` stays minimal: what it is,
   installation, usage, quality commands and links.

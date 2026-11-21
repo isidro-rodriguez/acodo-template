@@ -14,12 +14,15 @@ def test_main_is_callable() -> None:
     assert callable(main)
 
 
-def test_main_prints_the_logo(capsys: pytest.CaptureFixture[str]) -> None:
-    """``main`` imprime todas las filas del logo."""
+def test_main_prints_the_logo_and_a_log_line(
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """``main`` imprime todas las filas del logo y el mensaje del logger."""
     main()
 
-    output = capsys.readouterr().out
-    assert len(output.splitlines()) == len(LOGO_ART.strip("\n").splitlines())
+    lines = capsys.readouterr().out.splitlines()
+    assert lines[:-1] == LOGO_ART.strip("\n").splitlines()
+    assert lines[-1] == f"[INFO] acodo-template {__version__} listo."
 
 
 @pytest.mark.parametrize(

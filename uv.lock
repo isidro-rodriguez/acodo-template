@@ -4,16 +4,16 @@ requires-python = ">=3.13"
 
 [[package]]
 name = "acodo"
-version = "0.3.0"
+version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/eb/3f/743d55a2db9def85d64d257a9ac43f31ffdba7368cfe687693f63e074df5/acodo-0.3.0.tar.gz", hash = "sha256:e0b7eba84ca73132c0a7fd7cc520926e3762ac55a29f3c8dea50cb98eecdc832", size = 26539, upload-time = "2026-10-24T18:40:14.959Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/38/63/f87c3cb2e3690e11b6c15e1c350972a8fbe71bce82a5de245e688b277507/acodo-0.6.0.tar.gz", hash = "sha256:3ff752b77686bbfdb981487905d464d360c0859ccb9cfdf04ea9c285b79b333d", size = 29353, upload-time = "2026-11-21T18:31:25.218Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/16/80/a258b92a95f3a79fe0e24d7c2afbbf6028d9f04094371aac3631b4c3eeec/acodo-0.3.0-py3-none-any.whl", hash = "sha256:ab9374282380919d2dd3173497ffe13afeab1c342432f2aa1043d47393f2eac1", size = 29745, upload-time = "2026-10-24T18:40:13.842Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/b8/52768d702464263deef8c94809693dadfc0d320d1a2dce7c12088ac2e516/acodo-0.6.0-py3-none-any.whl", hash = "sha256:0d5a01e206c105b6ec9db92f0c5e48e5bc9412eafcc8917617589cdb329969f3", size = 32289, upload-time = "2026-11-21T18:31:24.422Z" },
 ]
 
 [[package]]
 name = "acodo-template"
-version = "0.4.0"
+version = "0.5.0"
 source = { editable = "." }
 dependencies = [
     { name = "acodo" },
